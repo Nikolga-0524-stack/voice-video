@@ -1,0 +1,14 @@
+# Виртуальное окружение
+venv/
+.env
+
+# Аудио/изображения (опционально)
+speech.ogg
+image.jpg
+result.jpg
+
+# Системные файлы
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
